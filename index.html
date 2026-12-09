@@ -11,8 +11,9 @@
 
 <meta content="EnglishGo 2.0 — Free bilingual English learning for Vietnamese speakers, A1 to B1." name="description"/>
 <title>EnglishGo — Learn English · Học tiếng Anh</title>
-<link rel="icon" type="image/png" href="./englishgo-icon.png?v=1"/>
-<link rel="apple-touch-icon" href="./englishgo-icon.png?v=1"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="icon" type="image/png" href="./englishgo-icon.png?v=2"/>
+<link rel="apple-touch-icon" href="./englishgo-icon.png?v=2"/>
 <style>
 :root{--bg:#f4f6fb;--card:#fff;--ink:#17233c;--muted:#68758d;--line:#e5eaf2;--blue:#4169e1;--navy:#142342;--pale:#edf2ff;--green:#14865e;--gold:#e8a83c;--shadow:0 12px 30px #1d31500c}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
@@ -520,10 +521,85 @@ html { background: #142342; }
 }
 .eg-quiz .btn{align-self:flex-start}
 </style>
+<style id="eg-ui-refresh">
+/* ===== EnglishGo UI refresh: tokens ===== */
+:root{--bg:#f3f6fc;--card:#fff;--ink:#14213d;--muted:#5f6c85;--line:#e3e9f4;--blue:#3b5bdb;--blue2:#4c6ef5;--navy:#10203f;--pale:#eaf0ff;--green:#12936a;--gold:#f0a93b;--r:18px;--shadow:0 1px 2px #14213d0a,0 10px 28px #14213d0f}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(900px 420px at 100% -80px,#dfe8ff80,transparent 70%),var(--bg);-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+h1,h2,h3{letter-spacing:-.02em}
+.home-welcome h1,.home-welcome h2,.home-welcome h3,.hero h1,.hero h2,.hero h3{color:#fff}
+.page-header .eyebrow,.eyebrow{letter-spacing:.14em}
+/* header */
+header{background:linear-gradient(180deg,#112347,#0f1f3d)!important;box-shadow:0 8px 24px #0b183422!important}
+.brand-logo{border-radius:14px!important}
+/* cards & panels */
+.card,.panel{border-radius:var(--r);border:1px solid var(--line);box-shadow:var(--shadow)}
+.eg-picker-card,.home-tool,.home-secondary button{border-radius:var(--r)!important;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.eg-picker-card:hover,.home-tool:hover,.home-secondary button:hover{transform:translateY(-3px);box-shadow:0 14px 32px #3b5bdb22!important;border-color:#a9bcff!important}
+.eg-picker-card:active,.home-tool:active{transform:scale(.985)}
+.eg-picker-icon,.home-tool .ico{background:linear-gradient(145deg,#eef3ff,#dfe8ff)!important;box-shadow:inset 0 0 0 1px #ffffffaa}
+.home-tools .home-tool:nth-child(4n+2) .ico{background:linear-gradient(145deg,#e9fbf3,#d3f5e6)!important}
+.home-tools .home-tool:nth-child(4n+3) .ico{background:linear-gradient(145deg,#fff5e3,#ffe9c2)!important}
+.home-tools .home-tool:nth-child(4n+4) .ico{background:linear-gradient(145deg,#fdeeff,#f4d9fb)!important}
+.eg-picker-open,.home-tool h3{color:var(--ink)}
+.eg-picker-open{color:var(--blue)}
+/* buttons */
+.btn{background:linear-gradient(180deg,var(--blue2),var(--blue));color:#fff;border-radius:12px;padding:11px 17px;font-weight:700;box-shadow:0 6px 14px #3b5bdb33;transition:transform .15s,box-shadow .15s,filter .15s}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.line,.btn.soft,.btn.white,.btn.gold{box-shadow:none}
+.btn.line{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.soft{background:var(--pale);color:#2c47b3}
+.btn.gold{background:var(--gold)}
+/* form controls */
+select,input[type=text],input[type=search],input:not([type]),textarea{border:1.5px solid var(--line)!important;border-radius:12px!important;background:#fff;color:var(--ink);padding:11px 13px;transition:border-color .15s,box-shadow .15s}
+select:focus,input:focus,textarea:focus{outline:none;border-color:var(--blue2)!important;box-shadow:0 0 0 4px #4c6ef52b}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #4c6ef577;outline-offset:2px}
+/* badges, quiz choices */
+.badge,.tag,.pill{background:var(--pale);color:#2c47b3;border-radius:999px}
+.choice,.choices button,.eg-quiz button{border-radius:12px}
+/* hero on home */
+.home-welcome{background:radial-gradient(520px 260px at 92% 0,#7aa2ff66,transparent 70%),linear-gradient(125deg,#0f2447 0%,#1b4a8f 60%,#3f73db 100%)!important;border-radius:26px!important;box-shadow:0 18px 40px #1b4a8f33!important;position:relative;overflow:hidden}
+.home-welcome::after{content:"";position:absolute;right:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;background:#ffffff0f}
+.home-welcome .eyebrow{display:inline-block;padding:5px 11px;border-radius:999px;background:#ffffff1f;color:#e6efff}
+.home-feature{border-radius:20px!important;box-shadow:var(--shadow)}
+.page-header h1,.title{font-weight:800}
+/* tables of words */
+.wordrow,.savedrow{border-radius:14px}
+.bar{border-radius:99px;overflow:hidden}
+/* mobile */
+@media(max-width:600px){
+  main{margin-top:14px!important}
+  .home-welcome{padding:20px!important;border-radius:22px!important}
+  .home-welcome .eyebrow{font-size:10px;letter-spacing:.1em}
+  .home-welcome h1.home-greeting{font-size:21px!important}
+  .home-welcome p{font-size:14px;margin-bottom:0}
+  .home-section-head h2{font-size:19px}
+  .btn{padding:12px 16px}
+  .eg-picker-title{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style id="eg-polish-2026-12">
+.page-header .eyebrow{color:#3155b5}
+body{min-height:100vh}
+.eg-more{display:block;margin:14px auto}
+.eg-more[hidden]{display:none}
+.eg-browse{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+@media(max-width:600px){
+  body > header .nav{grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"logo login" "links links"!important;gap:6px 8px!important;padding:8px 10px 6px!important}
+  body > header .brand-logo{width:128px!important;height:40px!important;justify-self:start}
+  body > header #cloudLoginBtn{justify-self:end!important;max-width:100%!important;font-size:12px!important;padding:8px 10px!important}
+  body > header .nav > .lang{display:none!important}
+  body > header #mainNav .nav-label{display:none}
+  body > header #mainNav{justify-content:space-between!important;gap:2px!important}
+  body > header #mainNav > button,body > header #mainNav > .nav-group > summary{padding:8px 5px!important;gap:3px!important}
+}
+</style>
 </head>
 <body>
 <header><div class="nav">
-<a aria-label="EnglishGo - Trang chủ" class="brand-logo" href="#" onclick="document.querySelector('[data-page=home]')?.click();return false"><img alt="EnglishGo" src="englishgo-logo.png?v=20261117"/></a>
+<a aria-label="EnglishGo - Trang chủ" class="brand-logo" href="#" onclick="document.querySelector('[data-page=home]')?.click();return false"><img alt="EnglishGo" src="englishgo-logo.png?v=20261208"/></a>
 <nav aria-label="Main navigation" class="navlinks" id="mainNav">
 <button class="active nav-home" data-page="home">⌂ Home</button>
 <details class="nav-group"><summary>📚 Learn <span aria-hidden="true">▾</span></summary><div class="nav-menu">
@@ -535,7 +611,7 @@ html { background: #142342; }
 <details class="nav-group"><summary>🎯 Practice <span aria-hidden="true">▾</span></summary><div class="nav-menu">
 <button data-page="translation">🔁 Translation Reflex </button><button data-page="phrases">🧩 Topic Phrases · Cụm từ theo chủ đề</button>
 </div></details>
-<button data-page="cloud">☁ Cloud Sync</button></nav>
+<button aria-label="Cloud Sync" data-page="cloud">☁<span class="nav-label"> Cloud Sync</span></button></nav>
 <button class="btn line" id="cloudLoginBtn" onclick="cloudSignIn()">☁ Sign in · Đăng nhập</button><button class="lang" onclick="alert('English + Vietnamese are shown together in this version. Phiên bản này hiển thị song song tiếng Anh và tiếng Việt.')">EN | VI</button></div></header>
 <main>
 <section class="page" id="spokenenglish">
@@ -658,9 +734,9 @@ html { background: #142342; }
 </section>
 <section class="page" id="phrases">
 <div class="page-header"><div><p class="eyebrow">TOPIC PHRASES · LEARN IN CONTEXT</p><h1>🧩 Topic Phrases · Cụm từ theo chủ đề</h1><p>Học cụm từ thực tế, câu ví dụ, IPA từng từ (American English), nghĩa và luyện tập liên tục.</p></div></div>
-<div class="panel phrase-filter-panel"><div class="row phrase-filter-row" style="gap:12px;flex-wrap:wrap;align-items:center"><label>Chủ đề / Topic <select id="phraseTopic"></select></label><label>Tìm cụm từ <input id="phraseSearch" placeholder="Search phrase or meaning"></label><button class="btn soft" id="phraseRandom">🎲 Cụm từ ngẫu nhiên</button></div><p id="phraseCount" class="small muted"></p></div>
+<div class="panel eg-browse" data-eg-title="Học cụm từ theo chủ đề" data-eg-desc="Lọc theo chủ đề, xem nghĩa, phiên âm và câu ví dụ."><div class="panel phrase-filter-panel"><div class="row phrase-filter-row" style="gap:12px;flex-wrap:wrap;align-items:center"><label>Chủ đề / Topic <select id="phraseTopic"></select></label><label>Tìm cụm từ <input id="phraseSearch" placeholder="Search phrase or meaning"></label><button class="btn soft" id="phraseRandom">🎲 Cụm từ ngẫu nhiên</button></div><p id="phraseCount" class="small muted"></p></div>
 <div id="phraseCards" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px"></div>
-<div class="panel" style="margin-top:20px"><h2>📝 Practice Zone · Khu bài tập</h2><p>Kho bài tập tạo theo cụm từ đã chọn: trắc nghiệm nghĩa, điền cụm từ, chọn câu đúng, dịch tình huống. Mỗi lượt có 20 câu và có thể luyện lại vô hạn.</p><div class="row" style="flex-wrap:wrap"><button class="btn" id="phraseStartQuiz">▶ Bắt đầu 20 câu</button><button class="btn soft" id="phraseStartFill">✍️ Luyện điền cụm từ</button><button class="btn line" id="phraseStartTranslate">🔁 Luyện dịch tình huống</button></div><div id="phraseQuiz" style="margin-top:14px"></div><div id="phraseQuizResult" class="small" style="margin-top:10px"></div></div>
+</div><div class="panel" data-eg-title="Luyện tập cụm từ" data-eg-desc="Trắc nghiệm, điền từ và dịch câu." style="margin-top:20px"><h2>📝 Practice Zone · Khu bài tập</h2><p>Kho bài tập tạo theo cụm từ đã chọn: trắc nghiệm nghĩa, điền cụm từ, chọn câu đúng, dịch tình huống. Mỗi lượt có 20 câu và có thể luyện lại vô hạn.</p><div class="row" style="flex-wrap:wrap"><button class="btn" id="phraseStartQuiz">▶ Bắt đầu 20 câu</button><button class="btn soft" id="phraseStartFill">✍️ Luyện điền cụm từ</button><button class="btn line" id="phraseStartTranslate">🔁 Luyện dịch tình huống</button></div><div id="phraseQuiz" style="margin-top:14px"></div><div id="phraseQuizResult" class="small" style="margin-top:10px"></div></div>
 </section>
 <section class="page" id="daily100">
 <h1 class="title">🌱 100 ngày chinh phục tiếng Anh</h1>
@@ -708,7 +784,7 @@ html { background: #142342; }
 <section class="page" id="shadowing">
 <h1 class="title">🎙️ Shadowing · Luyện nói nhại</h1>
 <p class="intro">Nghe một câu tiếng Anh, nhại lại ngay theo nhịp và ngữ điệu. Listen, repeat and build speaking confidence.</p>
-<div class="panel">
+<div class="panel" data-eg-title="Nhại từng câu · Sentence shadowing" data-eg-desc="Nghe một câu, nhại lại, ghi âm và so sánh.">
 <div class="controls"><label class="small" for="shadowMode">Dạng bài · Practice type</label><select id="shadowMode" onchange="egShadowModeChanged()"><option value="sentences">Câu đơn · Sentences</option><option value="dialogues">Hội thoại · Dialogues</option></select><label class="small" for="shadowLesson">Chủ đề · Topic</label><select id="shadowLesson" onchange="egShadowLoad()"></select></div>
 <div class="badge" id="shadowLevel">A1 · Câu 1</div><div class="shadow-sentence" id="shadowSentence" aria-live="polite">I usually get up at seven.</div>
 <p class="muted" id="shadowMeaning">Tôi thường thức dậy lúc bảy giờ.</p><div id="shadowDialogueLines" style="display:grid;gap:8px;margin:12px 0"></div>
@@ -733,7 +809,7 @@ html { background: #142342; }
 <section class="page" id="realconversation">
 <h1 class="title">Real-Life English · Giao tiếp thực tế</h1>
 <p class="intro">Practice everyday conversations, choose a reply or write your own. Luyện hội thoại đời thường, chọn câu trả lời hoặc tự nhập câu.</p>
-<div class="panel">
+<div class="panel" data-eg-title="Chọn câu trả lời · Choose your reply" data-eg-desc="Hội thoại đời thường: chọn đáp án hoặc tự nhập câu.">
 <div class="controls">
 <select id="rlTopic" onchange="rlLoadTopic(true)"></select>
 <select id="rlLevel" onchange="rlFilterLevel()">
@@ -2899,7 +2975,7 @@ phrasalData.push(
 function phrasalRender(){
  const q=(document.getElementById("phrasalSearch")?.value||"").toLowerCase();
  const rows=phrasalData.filter(x=>x.join(" ").toLowerCase().includes(q));
- document.getElementById("phrasalList").innerHTML=rows.map(x=>"<article class='phrasal-item'><small class='badge'>"+(x[3]||"Cụm từ")+"</small><h3>"+x[0]+"</h3><p>"+x[1]+"</p><i>"+x[2]+"</i><p><button class='btn line' onclick='speakSpokenEnglish("+JSON.stringify(x[0])+")'>🔊 Nghe phát âm</button></p></article>").join("")||"<p>Không tìm thấy cụm từ.</p>";
+ document.getElementById("phrasalList").innerHTML=rows.map(x=>"<article class='phrasal-item'><small class='badge'>"+(x[3]||"Cụm từ")+"</small><h3>"+x[0]+"</h3><p>"+x[1]+"</p><i>"+x[2]+"</i><p><button class='btn line' data-say='"+String(x[0]).replace(/&/g,"&amp;").replace(/'/g,"&#39;")+"' onclick='speakSpokenEnglish(this.dataset.say)'>🔊 Nghe phát âm</button></p></article>").join("")||"<p>Không tìm thấy cụm từ.</p>";
 }
 
 /* Expanded practice library: additional lessons and examples */
@@ -3908,6 +3984,7 @@ document.addEventListener("DOMContentLoaded",function(){
   return (el&&el.textContent||"").replace(/\s+/g," ").trim();
  }
  function getTitle(block,index,pageId){
+  if(block.dataset.egTitle)return block.dataset.egTitle;
   if(specialTitles[pageId]&&specialTitles[pageId][index])return specialTitles[pageId][index];
   const heading=block.querySelector("h2,h3,h4,summary");
   let title=cleanText(heading);
@@ -3918,6 +3995,7 @@ document.addEventListener("DOMContentLoaded",function(){
   return title.length>64?title.slice(0,61)+"…":title;
  }
  function getDescription(block,title){
+  if(block.dataset.egDesc)return block.dataset.egDesc;
   const p=Array.from(block.querySelectorAll(":scope > p, :scope > div > p")).find(x=>cleanText(x));
   let desc=cleanText(p);
   if(!desc)desc="Mở phần học này để bắt đầu luyện tập.";
@@ -6468,9 +6546,10 @@ Object.assign(T,{
 const all=Object.entries(T).flatMap(([topic,arr])=>arr.map(a=>({topic,phrase:a[0],vi:a[1],ex:a[2],ipa:a[3]})));const $=id=>document.getElementById(id),sel=$("phraseTopic"),cards=$("phraseCards"),search=$("phraseSearch");if(!sel)return;
 sel.innerHTML='<option value="all">Tất cả chủ đề</option>'+Object.keys(T).map(t=>'<option>'+t+'</option>').join('');
 function list(){return all.filter(x=>(sel.value==="all"||x.topic===sel.value)&&(!search.value||[x.phrase,x.vi,x.ex,x.topic].join(" ").toLowerCase().includes(search.value.toLowerCase())))}
-function render(){let L=list();$("phraseCount").textContent=L.length+" cụm từ · "+Object.keys(T).length+" chủ đề · American IPA từng từ";cards.innerHTML=L.map(x=>'<article class="card"><span class="badge">'+x.topic+'</span><h3>'+x.phrase+'</h3><p><b>🇻🇳 '+x.vi+'</b></p><div class="example"><b>Example:</b> '+x.ex+'</div><p class="small"><b>🇺🇸 IPA từng từ:</b><br>'+x.ipa+'</p><button class="btn line" onclick="phraseSpeak('+JSON.stringify(x.phrase)+')">🔊 Nghe cụm</button> <button class="btn soft" onclick="phraseSpeak('+JSON.stringify(x.ex)+')">🔊 Nghe câu</button></article>').join('')}
+let limit=12;const att=s=>String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;");const more=document.createElement("button");more.type="button";more.className="btn soft eg-more";cards.after(more);more.onclick=()=>{limit+=12;render()};
+function render(){let L=list();more.hidden=L.length<=limit;more.textContent="Xem thêm · còn "+(L.length-limit)+" cụm";$("phraseCount").textContent=L.length+" cụm từ · "+Object.keys(T).length+" chủ đề · American IPA từng từ";cards.innerHTML=L.slice(0,limit).map(x=>'<article class="card"><span class="badge">'+x.topic+'</span><h3>'+x.phrase+'</h3><p><b>🇻🇳 '+x.vi+'</b></p><div class="example"><b>Example:</b> '+x.ex+'</div><p class="small"><b>🇺🇸 IPA từng từ:</b><br>'+x.ipa+'</p><button class="btn line" data-say="'+att(x.phrase)+'" onclick="phraseSpeak(this.dataset.say)">🔊 Nghe cụm</button> <button class="btn soft" data-say="'+att(x.ex)+'" onclick="phraseSpeak(this.dataset.say)">🔊 Nghe câu</button></article>').join('')}
 window.phraseSpeak=t=>{try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang="en-US";speechSynthesis.speak(u)}catch(e){}};
-sel.onchange=render;search.oninput=render;$("phraseRandom").onclick=()=>{let x=all[Math.floor(Math.random()*all.length)];sel.value=x.topic;search.value=x.phrase;render()};
+sel.onchange=search.oninput=()=>{limit=12;render()};$("phraseRandom").onclick=()=>{let x=all[Math.floor(Math.random()*all.length)];sel.value=x.topic;search.value=x.phrase;limit=12;render()};
 let Q=[],i=0,score=0,mode="mc";function start(m){mode=m;i=0;score=0;Q=Array.from({length:20},()=>all[Math.floor(Math.random()*all.length)]);$("phraseQuizResult").textContent="";show()}
 function show(){if(i>=Q.length){$("phraseQuiz").innerHTML='<div class="card"><h3>Hoàn thành lượt! 🎉</h3><p>'+score+'/20 đúng · '+Math.round(score/20*100)+'%</p><button class="btn" onclick="phraseAgain()">Luyện lại</button></div>';return}let x=Q[i],prompt=mode==="mc"?"Nghĩa của cụm: "+x.phrase:mode==="fill"?"Dịch sang cụm từ tiếng Anh: "+x.vi:"Dịch câu này sang tiếng Anh: "+x.ex;let h='<div class="card"><b>Câu '+(i+1)+'/20</b><h3>'+prompt+'</h3>';if(mode==="mc"){let opts=[x.vi,...all.filter(y=>y!==x).sort(()=>Math.random()-.5).slice(0,3).map(y=>y.vi)].sort(()=>Math.random()-.5);h+='<div class="grid">'+opts.map(o=>'<button class="btn soft phrase-option">'+o+'</button>').join('')+'</div>'}else h+='<input id="phraseAnswer" placeholder="Nhập đáp án..."><button class="btn" id="phraseCheck">Kiểm tra</button>';h+='<p id="phraseFeedback"></p></div>';$("phraseQuiz").innerHTML=h;if(mode==="mc")document.querySelectorAll(".phrase-option").forEach(b=>b.onclick=()=>answer(b.textContent===x.vi));else $("phraseCheck").onclick=()=>{let v=$("phraseAnswer").value.trim().toLowerCase();answer(mode==="fill"?v===x.phrase.toLowerCase():v===x.ex.toLowerCase())}}
 function answer(ok){if(ok)score++;$("phraseFeedback").textContent=(ok?"Đúng! ✓ ":"Đáp án: ")+(mode==="translate"?Q[i].ex:Q[i].phrase+" — "+Q[i].vi);setTimeout(()=>{i++;show()},900)}
