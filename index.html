@@ -12,6 +12,7 @@
 <meta content="EnglishGo 2.0 — Free bilingual English learning for Vietnamese speakers, A1 to B1." name="description"/>
 <title>EnglishGo — Learn English · Học tiếng Anh</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"/>
 <link rel="icon" type="image/png" href="./englishgo-icon.png?v=2"/>
 <link rel="apple-touch-icon" href="./englishgo-icon.png?v=2"/>
 <style>
@@ -713,6 +714,58 @@ html{background:#F3F6FC!important}
   .eg-side-login{flex:none;margin-top:auto;height:44px;border:1px solid #E3E8F5;border-radius:12px;background:#fff;color:#16213E;font:600 13px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:none}
   .eg-side-login:hover{filter:none;transform:none;background:#F1F4FC}
 }
+</style>
+<style id="eg-premium">
+/* ===== Premium finish: tokens, depth, type, motion ===== */
+:root{--ink:#0B1220;--muted:#5B6578;--line:#E7EAF2;--bg:#F5F6FA;--accent:#3B4EF0;--accent2:#2A3BD1;--r:22px;--shadow:0 1px 1px #0b122008,0 2px 6px #0b122008,0 14px 34px -6px #0b12200f}
+html{background:#F5F6FA!important}
+body{background:radial-gradient(900px 480px at 88% -140px,#E2E7FF 0,transparent 62%),radial-gradient(640px 360px at -8% 18%,#F1EAFF 0,transparent 58%),#F5F6FA;color:var(--ink);letter-spacing:-.011em}
+h1,h2,h3,.eg-greet-title,.eg-hero h2,.eg-section-title,.eg-sheet-h,.eg-tile-txt b,.eg-picker-title{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
+.page-header h1,h1.title,.eg-greet-title{font-weight:700;letter-spacing:-.035em}
+.page-header .eyebrow,.page > .eyebrow{padding:5px 11px;border-radius:999px;background:#E9EDFF;color:var(--accent2);letter-spacing:.1em}
+.panel,.card{border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.panel .panel,.card .panel{box-shadow:none;border-radius:18px;background:#FAFBFE}
+.btn:not(.line):not(.soft):not(.white):not(.gold){background:linear-gradient(180deg,#4A5CF6 0%,#3447E8 100%);border-radius:14px;box-shadow:0 10px 20px -10px #3447e8aa,inset 0 1px 0 #ffffff40}
+.btn.line{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.soft{background:#ECEFFF;color:var(--accent2)}
+select,input[type=search],input[type=text],input:not([type]),textarea{border-radius:14px!important;background:#fff}
+.wordrow,.phrasal-item,.eg-picker-card{border-radius:18px;box-shadow:var(--shadow)}
+.eg-picker-card:hover{box-shadow:0 18px 40px -12px #3b4ef03d!important}
+
+/* home */
+.eg-streak{background:linear-gradient(180deg,#FFF9E8,#FCEFC9);color:#7A5410;border:1px solid #F0DDA6;box-shadow:0 4px 10px -6px #b8893b66}
+.eg-hero{padding:24px;border:1px solid #ffffff1f;background:radial-gradient(420px 220px at 100% 0,#7288FF55,transparent 70%),radial-gradient(300px 200px at 0 100%,#00000033,transparent 70%),linear-gradient(150deg,#0E1A4A 0%,#1B2C9C 55%,#3347E6 100%);box-shadow:0 28px 50px -20px #1b2c9c80,inset 0 1px 0 #ffffff29}
+.eg-hero-tag{justify-self:start;padding:5px 11px;border-radius:999px;background:#ffffff1a;border:1px solid #ffffff26;font-size:10.5px}
+.eg-hero-bar{height:6px;background:#ffffff2e}
+.eg-hero-bar span{background:linear-gradient(90deg,#fff,#CAD3FF)}
+.eg-hero-btn{color:#1B2C9C;box-shadow:0 12px 24px -12px #000000aa}
+.eg-section-title{font-weight:700;font-size:18px;letter-spacing:-.025em}
+.eg-tile{border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.eg-tile:hover{border-color:#C9D2FF;box-shadow:0 18px 38px -14px #3b4ef040}
+.eg-ico{border-radius:14px;background:linear-gradient(150deg,var(--ibg) 0%,#fff 130%);box-shadow:inset 0 0 0 1px #ffffffb8,0 3px 8px -2px #0b12200f}
+@keyframes egRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.eg-home>*{animation:egRise .55s cubic-bezier(.2,.7,.2,1) both}
+.eg-home>:nth-child(2){animation-delay:.06s}.eg-home>:nth-child(3){animation-delay:.12s}
+.eg-tiles>*{animation:egRise .5s cubic-bezier(.2,.7,.2,1) both}
+.eg-tiles>:nth-child(1){animation-delay:.16s}.eg-tiles>:nth-child(2){animation-delay:.2s}.eg-tiles>:nth-child(3){animation-delay:.24s}.eg-tiles>:nth-child(4){animation-delay:.28s}.eg-tiles>:nth-child(5){animation-delay:.32s}.eg-tiles>:nth-child(6){animation-delay:.36s}.eg-tiles>:nth-child(7){animation-delay:.4s}.eg-tiles>:nth-child(8){animation-delay:.44s}
+
+@media(max-width:820px){
+  body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+  #egTabbar{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));height:64px;padding:0 6px;border:1px solid #ffffffb8;border-radius:26px;background:#ffffffd1;-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);box-shadow:0 16px 36px -10px #0b122040,0 0 0 1px #0b12200a}
+  #egTabbar button{border-radius:18px;min-width:56px;height:52px}
+  #egTabbar button.on{background:#E9EDFF;color:var(--accent2)}
+  #egSheet{border-radius:28px 28px 0 0}
+  .eg-sheet-item{border-radius:14px;border-bottom:0;margin:2px 0}
+  .eg-sheet-item:active{background:#F1F3FB}
+}
+@media(min-width:821px){
+  #egSidebar{background:#ffffffd9;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-right:1px solid var(--line)}
+  .eg-side-item{position:relative}
+  .eg-side-item.on{background:linear-gradient(180deg,#EFF2FF,#E7EBFF);color:var(--accent2)}
+  .eg-side-item.on::before{content:"";position:absolute;left:-14px;top:9px;bottom:9px;width:4px;border-radius:0 4px 4px 0;background:var(--accent)}
+  .eg-side-label{color:#8A94AA}
+}
+@media(prefers-reduced-motion:reduce){.eg-home>*,.eg-tiles>*{animation:none}}
 </style>
 <body>
 <header><div class="nav">
