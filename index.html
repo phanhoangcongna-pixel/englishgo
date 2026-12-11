@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<html lang="en"><head>
+<script>try{var __t=localStorage.getItem("eg-theme");document.documentElement.setAttribute("data-theme",__t==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<meta name="theme-color" content="#0A0E1A"/><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
 
 
 
@@ -767,6 +769,91 @@ select,input[type=search],input[type=text],input:not([type]),textarea{border-rad
 }
 @media(prefers-reduced-motion:reduce){.eg-home>*,.eg-tiles>*{animation:none}}
 </style>
+<style id="eg-dark">
+/* ===== Tối sang trọng: midnight + champagne gold (default), light still available ===== */
+.page-header h1,h1.title,.eg-greet-title{letter-spacing:-.02em}
+.eg-tile-txt b,.eg-picker-title,.panel h2,.card h2{letter-spacing:-.012em}
+.eg-greet-side{flex:none;display:flex;align-items:center;gap:8px}
+.eg-theme-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:none;padding:0;min-height:0}
+.eg-theme-btn:hover{filter:none;transform:none}
+.eg-theme-btn .i-sun{display:none}
+html[data-theme="dark"] .eg-theme-btn .i-sun{display:block}
+html[data-theme="dark"] .eg-theme-btn .i-moon{display:none}
+html[data-theme="dark"]{color-scheme:dark;--ink:#EDEFF7;--muted:#9AA4BE;--line:#242D47;--bg:#0A0E1A;--accent:#D8B46B;--accent2:#E9CB8E;--shadow:0 1px 0 #ffffff0a inset,0 18px 40px -18px #000000cc}
+html[data-theme="dark"],html[data-theme="dark"] body{background:#0A0E1A!important;color:var(--ink)}
+html[data-theme="dark"] body{background:radial-gradient(820px 460px at 92% -170px,#2B2412 0,transparent 62%),radial-gradient(700px 420px at -12% 8%,#141C3F 0,transparent 60%),#0A0E1A!important}
+html[data-theme="dark"] :is(h1,h2,h3,h4){color:var(--ink)}
+html[data-theme="dark"] :is(.muted,.small.muted,.intro,.page-header p,.eg-greet p,.eg-tile-txt small,.footer,label,.small){color:var(--muted)}
+html[data-theme="dark"] :is(.panel,.card,.eg-tile,.eg-picker-card,.wordrow,.phrasal-item,.eg-theme-btn){background:#111729!important;border-color:var(--line)!important;color:var(--ink);box-shadow:var(--shadow)}
+html[data-theme="dark"] :is(.panel .panel,.card .panel,.card .card,.panel .card){background:#0D1323!important;box-shadow:none}
+html[data-theme="dark"] .eg-tile:hover{border-color:#5B4A22!important;box-shadow:0 18px 38px -16px #d8b46b40}
+html[data-theme="dark"] .eg-picker-card:hover{box-shadow:0 18px 40px -16px #d8b46b40!important;border-color:#5B4A22!important}
+html[data-theme="dark"] :is(select,input,textarea){background:#0C1222!important;color:var(--ink)!important;border:1.5px solid #2A3454!important}
+html[data-theme="dark"] :is(select,input,textarea):focus{border-color:#D8B46B!important;box-shadow:0 0 0 4px #d8b46b2b}
+html[data-theme="dark"] ::placeholder{color:#6F7A97}
+html[data-theme="dark"] option{background:#0C1222;color:var(--ink)}
+html[data-theme="dark"] .btn:not(.line):not(.soft):not(.white):not(.gold){background:linear-gradient(180deg,#EBCF92 0%,#C99B4A 100%);color:#1A1408;box-shadow:0 12px 24px -12px #c99b4acc,inset 0 1px 0 #ffffff55}
+html[data-theme="dark"] .btn.line{background:#111729;color:var(--ink);border:1px solid #2A3454}
+html[data-theme="dark"] .btn.soft{background:#1A2340;color:#E9CB8E}
+html[data-theme="dark"] :is(.badge,.page-header .eyebrow,.page > .eyebrow){background:#1C2441;color:#E9CB8E}
+html[data-theme="dark"] .bar{background:#1C2441}
+html[data-theme="dark"] .bar>span{background:linear-gradient(90deg,#C99B4A,#EBCF92)}
+html[data-theme="dark"] .vocab-level-group h3{background:#1A2340!important;color:#E9CB8E!important;box-shadow:0 6px 10px #0A0E1A}
+html[data-theme="dark"] .eg-picker-open{color:#E9CB8E}
+/* home */
+html[data-theme="dark"] .eg-streak{background:#221C0E;color:#E9CB8E;border-color:#4F4220;box-shadow:none}
+html[data-theme="dark"] .eg-hero{background:radial-gradient(440px 240px at 100% 0,#D8B46B38,transparent 70%),radial-gradient(300px 200px at 0 100%,#00000066,transparent 70%),linear-gradient(150deg,#0D1428 0%,#131D45 60%,#1B2A66 100%);border:1px solid #D8B46B47;box-shadow:0 30px 56px -24px #000000,inset 0 1px 0 #ffffff1a}
+html[data-theme="dark"] .eg-hero h2{color:#fff}
+html[data-theme="dark"] .eg-hero-tag{background:#d8b46b1f;border-color:#d8b46b55;color:#EBCF92}
+html[data-theme="dark"] .eg-hero-bar{background:#ffffff1f}
+html[data-theme="dark"] .eg-hero-bar span{background:linear-gradient(90deg,#C99B4A,#F3DDA8)}
+html[data-theme="dark"] .eg-hero-btn{background:linear-gradient(180deg,#EBCF92,#C99B4A);color:#1A1408;box-shadow:0 14px 26px -12px #c99b4acc}
+html[data-theme="dark"] .c-blue{--ibg:#1B2447;--ifg:#8FA2FF}
+html[data-theme="dark"] .c-green{--ibg:#10302A;--ifg:#4FD8A0}
+html[data-theme="dark"] .c-orange{--ibg:#36270F;--ifg:#F5B35A}
+html[data-theme="dark"] .c-purple{--ibg:#2B1D3A;--ifg:#D79BEA}
+html[data-theme="dark"] .c-red{--ibg:#3A1B22;--ifg:#FF8A97}
+html[data-theme="dark"] .c-sky{--ibg:#10303F;--ifg:#6CCBF2}
+html[data-theme="dark"] .c-teal{--ibg:#0F3333;--ifg:#5CD6CF}
+html[data-theme="dark"] .c-pink{--ibg:#3A1B2E;--ifg:#FF8FC0}
+html[data-theme="dark"] .eg-ico{background:var(--ibg);box-shadow:inset 0 0 0 1px #ffffff12}
+html[data-theme="dark"] :is(.eg-sheet-ico,.eg-side-ico){background:var(--ibg)}
+html[data-theme="dark"] .eg-picker-icon{background:#1B2447!important}
+/* shell */
+html[data-theme="dark"] body > header{background:#0A0E1A!important}
+html[data-theme="dark"] body > header #cloudLoginBtn{background:#111729!important;color:var(--ink)!important;border-color:#2A3454!important}
+@media(max-width:820px){
+  html[data-theme="dark"] #egTabbar{background:#0F1526d9;border-color:#ffffff14;box-shadow:0 18px 40px -10px #000000e6,0 0 0 1px #00000040}
+  html[data-theme="dark"] #egTabbar button{color:#7F8AA8}
+  html[data-theme="dark"] #egTabbar button.on{background:#201B10;color:#E9CB8E}
+  html[data-theme="dark"] #egSheet{background:#111729}
+  html[data-theme="dark"] .eg-sheet-h,html[data-theme="dark"] .eg-sheet-item{color:var(--ink)}
+  html[data-theme="dark"] .eg-sheet-item small{color:var(--muted)}
+  html[data-theme="dark"] .eg-sheet-item.on b{color:#E9CB8E}
+  html[data-theme="dark"] .eg-sheet-item:active{background:#182038}
+  html[data-theme="dark"] .eg-sheet-grab{background:#2A3454}
+}
+@media(min-width:821px){
+  html[data-theme="dark"] #egSidebar{background:#0C1120d9;border-right-color:var(--line)}
+  html[data-theme="dark"] .eg-side-item{color:#C9D0E4}
+  html[data-theme="dark"] .eg-side-item:hover{background:#151C31}
+  html[data-theme="dark"] .eg-side-item.on{background:#d8b46b1f;color:#E9CB8E}
+  html[data-theme="dark"] .eg-side-item.on::before{background:#D8B46B}
+  html[data-theme="dark"] .eg-side-login{background:#111729;color:var(--ink);border-color:#2A3454}
+  html[data-theme="dark"] .eg-side-label{color:#6F7A97}
+}
+/* hard-coded light surfaces inside pages */
+html[data-theme="dark"] :is(.example,.eg-example,.word-example){background:#0F1730!important;color:var(--ink);border-left-color:#D8B46B!important}
+html[data-theme="dark"] :is(.example,.eg-example) :is(b,strong){color:#F3E3BC}
+html[data-theme="dark"] :is(.example,.eg-example) em{color:var(--muted)}
+html[data-theme="dark"] .word{color:#E9CB8E}
+html[data-theme="dark"] :is([style*="background:#f"],[style*="background: #f"],[style*="background:#e"],[style*="background: #e"],[style*="background:#F"],[style*="background: #F"],[style*="background:white"],[style*="background: white"],[style*="background:#fff"],[style*="background-color:#f"],[style*="background-color: #f"]){background:#0D1323!important;color:var(--ink)}
+html[data-theme="dark"]{--card:#111729}
+html[data-theme="dark"] #daily100 .eg100-complete-dock{background:#111729;border-color:#2A3454;box-shadow:0 18px 36px -12px #000000cc}
+@media(max-width:820px){#daily100 .eg100-complete-dock{bottom:calc(90px + env(safe-area-inset-bottom,0px))}}
+@media(min-width:821px){html[data-theme="dark"] .eg-side-logo{background:#fff;border-radius:14px;padding:6px 10px;box-shadow:0 8px 20px -10px #000000cc}html[data-theme="dark"] .eg-side-logo img{width:130px}}
+.eg-side-theme{flex:none;display:flex;align-items:center;gap:12px;width:100%;min-height:42px;padding:4px 8px;margin-top:10px;border:0;border-radius:12px;background:none;box-shadow:none;color:inherit;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
+</style>
 <body>
 <header><div class="nav">
 <a aria-label="EnglishGo - Trang chủ" class="brand-logo" href="#" onclick="document.querySelector('[data-page=home]')?.click();return false"><img alt="EnglishGo" src="englishgo-logo.png?v=20261208"/></a>
@@ -865,7 +952,7 @@ select,input[type=search],input[type=text],input:not([type]),textarea{border-rad
 <div class="home-v2 eg-home">
 <div class="eg-greet">
 <div><h1 class="eg-greet-title">Hello! Hôm nay học gì?</h1><p>Mỗi ngày một chút, tiến bộ thấy rõ. Small steps, big progress.</p></div>
-<span class="eg-streak" id="egStreakChip" title="Chuỗi ngày học · Streak"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg><b id="egStreakNum">0</b> ngày</span>
+<div class="eg-greet-side"><span class="eg-streak" id="egStreakChip" title="Chuỗi ngày học · Streak"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg><b id="egStreakNum">0</b> ngày</span><button type="button" class="eg-theme-btn" aria-label="Đổi giao diện sáng hoặc tối" title="Sáng / Tối"><svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg><svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
 </div>
 <div class="eg-hero" id="englishgo-100day-home">
 <span class="eg-hero-tag">THỬ THÁCH 100 NGÀY · 100-DAY CHALLENGE</span>
@@ -887,7 +974,7 @@ select,input[type=search],input[type=text],input:not([type]),textarea{border-rad
 <button class="eg-tile c-pink" onclick="go('phrases')"><span class="eg-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="eg-tile-txt"><b>Cụm từ theo chủ đề</b><small>Topic Phrases</small></span></button>
 </div>
 </div>
-<div class="footer">EnglishGo 2.0 · Bản giao diện 10/12/2026 (app) · Free bilingual learning · Học tiếng Anh miễn phí<br/>Progress, XP and writing are stored locally on your device. Tiến độ được lưu trên thiết bị.</div>
+<div class="footer">EnglishGo 2.0 · Free bilingual learning · Học tiếng Anh miễn phí<br/>Progress, XP and writing are stored locally on your device. Tiến độ được lưu trên thiết bị.</div>
 </section>
 <section class="page" id="phrases">
 <div class="page-header"><div><p class="eyebrow">TOPIC PHRASES · LEARN IN CONTEXT</p><h1>🧩 Topic Phrases · Cụm từ theo chủ đề</h1><p>Học cụm từ thực tế, câu ví dụ, IPA từng từ (American English), nghĩa và luyện tập liên tục.</p></div></div>
@@ -6811,6 +6898,28 @@ $("phraseStartQuiz").onclick=()=>start("mc");$("phraseStartFill").onclick=()=>st
   pager('wordList','.wordrow',30);
   pager('phrasalList','.phrasal-item',18);
   pager('contextList','#contextList > *',5);
+})();
+</script>
+<script id="eg-theme-js">
+(function(){
+  function cur(){return document.documentElement.getAttribute('data-theme')==='light'?'light':'dark'}
+  function set(t){
+    document.documentElement.setAttribute('data-theme',t);
+    try{localStorage.setItem('eg-theme',t)}catch(e){}
+    var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0A0E1A':'#F5F6FA');
+    document.querySelectorAll('.eg-theme-btn,.eg-side-theme').forEach(function(b){b.setAttribute('aria-pressed',t==='dark'?'true':'false')});
+    var s=document.getElementById('egSideThemeLabel');if(s)s.textContent=t==='dark'?'Chế độ sáng':'Chế độ tối';
+  }
+  function toggle(){set(cur()==='dark'?'light':'dark')}
+  document.querySelectorAll('.eg-theme-btn').forEach(function(b){b.addEventListener('click',toggle)});
+  var side=document.getElementById('egSidebar');
+  if(side){
+    var b=document.createElement('button');b.type='button';b.className='eg-side-theme eg-side-item';
+    b.innerHTML='<span class="eg-side-ico c-sky"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span><span id="egSideThemeLabel"></span>';
+    b.addEventListener('click',toggle);
+    var login=side.querySelector('.eg-side-login');side.insertBefore(b,login);
+  }
+  set(cur());
 })();
 </script>
 </body></html>
